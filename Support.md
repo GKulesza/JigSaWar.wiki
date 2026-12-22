@@ -1,9 +1,9 @@
 # Support
 
-This page is the public support site for JigSaWar.
+This page is the public support site for JigSawOn.
 
 <p align="center">
-  <img src="images/plansza.png" alt="JigSaWar puzzle board" width="640">
+  <img src="images/plansza.png" alt="JigSawOn puzzle board" width="640">
 </p>
 
 ## In the game

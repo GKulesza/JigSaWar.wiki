@@ -1,6 +1,6 @@
 # Players, ranking and rewards
 
-JigSaWar is a solo game on one device. Several people can keep separate nicknames, scores and toy shelves.
+JigSawOn is a solo game on one device. Several people can keep separate nicknames, scores and toy shelves.
 
 ## Players
 

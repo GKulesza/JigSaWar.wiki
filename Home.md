@@ -1,13 +1,13 @@
-# JigSaWar
+# JigSawOn
 
 **Family jigsaw puzzles from pictures and your own photos.**  
 Studio etaosin · no account · no ads · no game server
 
 <p align="center">
-  <img src="images/start.png" alt="JigSaWar welcome screen with the etaosin bird and Play button" width="720">
+  <img src="images/start.png" alt="JigSawOn welcome screen with the etaosin bird and Play button" width="720">
 </p>
 
-JigSaWar is a calm puzzle game for children and grown-ups. Drag a colour piece onto the grey guide, or tap a piece and then its place on the board. The clock starts on the first move.
+JigSawOn is a calm puzzle game for children and grown-ups. Drag a colour piece onto the grey guide, or tap a piece and then its place on the board. The clock starts on the first move.
 
 This wiki is the public help site for the App Store and Google Play. It explains how to play, what the game stores, and how parents stay in control.
 
@@ -28,7 +28,7 @@ This wiki is the public help site for the App Store and Google Play. It explains
 ## The board
 
 <p align="center">
-  <img src="images/plansza.png" alt="JigSaWar board with a fox picture, grey guide and loose pieces" width="720">
+  <img src="images/plansza.png" alt="JigSawOn board with a fox picture, grey guide and loose pieces" width="720">
 </p>
 
 - **224** built-in illustrations in 14 themes
@@ -45,4 +45,4 @@ Use these wiki addresses in App Store Connect and Google Play Console:
 - Support: `Support`
 - Safety and parents: `Safety` and `For-Parents`
 
-JigSaWar 0.6.0 · © studio etaosin
+JigSawOn 0.6.0 · © studio etaosin

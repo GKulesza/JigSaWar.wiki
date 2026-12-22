@@ -1,10 +1,10 @@
 # Rules
 
-These rules apply to the JigSaWar app, this wiki and packs you export from the game.
+These rules apply to the JigSawOn app, this wiki and packs you export from the game.
 
 ## Play
 
-1. JigSaWar is for personal, family play on your own devices.
+1. JigSawOn is for personal, family play on your own devices.
 2. Use a nickname. Do not enter another person’s private details.
 3. Built-in pictures, music, toys and the studio bird belong to studio etaosin. Do not copy them out of the app for resale or for a competing product.
 4. You may use your own photos and MP3 files only if you have the right to use them.

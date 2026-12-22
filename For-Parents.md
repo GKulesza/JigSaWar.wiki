@@ -1,6 +1,6 @@
 # For parents
 
-JigSaWar is a family puzzle game with no account, no ads and no chat. This page explains play time, photos and store purchases.
+JigSawOn is a family puzzle game with no account, no ads and no chat. This page explains play time, photos and store purchases.
 
 <p align="center">
   <img src="images/etaosin-toy.png" alt="etaosin studio bird used on the welcome and About screens" width="220">

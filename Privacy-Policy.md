@@ -1,13 +1,13 @@
 # Privacy Policy
 
-**JigSaWar** · studio etaosin  
+**JigSawOn** · studio etaosin  
 Last updated: 22 December 2026
 
-This page is the public privacy policy for the JigSaWar app and website. It matches the policy shown in **Settings → About → Privacy policy**.
+This page is the public privacy policy for the JigSawOn app and website. It matches the policy shown in **Settings → About → Privacy policy**.
 
 ## English
 
-JigSaWar needs no account. Studio etaosin operates no game server and receives none of your photos, music or scores. The game has no ads and no analytics tools.
+JigSawOn needs no account. Studio etaosin operates no game server and receives none of your photos, music or scores. The game has no ads and no analytics tools.
 
 The game stores profiles, scores, rewards, settings and the launch count on your device. Use a nickname instead of your real name.
 
@@ -25,7 +25,7 @@ Children may use the game. A parent or guardian should supervise photo import, Z
 
 ## Polski
 
-JigSaWar działa bez konta. Studio etaosin nie prowadzi serwera gry i nie otrzymuje Twoich zdjęć, muzyki ani wyników. Gra nie zawiera reklam ani narzędzi analitycznych.
+JigSawOn działa bez konta. Studio etaosin nie prowadzi serwera gry i nie otrzymuje Twoich zdjęć, muzyki ani wyników. Gra nie zawiera reklam ani narzędzi analitycznych.
 
 Gra zapisuje na urządzeniu profile, wyniki, nagrody, ustawienia i liczbę uruchomień. Używaj pseudonimu zamiast prawdziwego imienia.
 

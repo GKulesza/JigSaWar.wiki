@@ -4,7 +4,7 @@
   <img src="images/plansza.png" alt="Puzzle board with a grey fox guide and nine loose pieces" width="720">
 </p>
 
-1. Open JigSaWar. The studio welcome screen lasts about 3 seconds. Tap **Play** / **Graj**, or tap anywhere, to skip ahead.
+1. Open JigSawOn. The studio welcome screen lasts about 3 seconds. Tap **Play** / **Graj**, or tap anywhere, to skip ahead.
 2. Choose a player name at the top of the board. The first launch uses **Player 1** / **Gracz 1**.
 3. Open **Pictures** / **Obrazki** and pick an illustration, or tap **Own photo** / **Własne zdjęcie**.
 4. Drag a colour piece onto the grey guide, or tap the piece and then the matching place.

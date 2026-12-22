@@ -1,6 +1,6 @@
 # Safety
 
-JigSaWar is a family puzzle game. It has no chat, no public profiles, no ads and no social feed. These notes help parents, reviewers and players keep it that way.
+JigSawOn is a family puzzle game. It has no chat, no public profiles, no ads and no social feed. These notes help parents, reviewers and players keep it that way.
 
 <p align="center">
   <img src="images/start.png" alt="Welcome screen with Play button" width="640">
